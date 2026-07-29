@@ -1,0 +1,463 @@
+{
+  "version": "20230830.11",
+  "metadata": {
+    "connectionStyle": "orthogonal",
+    "twoColumn": true
+  },
+  "nodes": [
+    {
+      "name": "Apollo Primary Compute Block",
+      "category": "Apollo SoC/Compute",
+      "description": "Primary application-compute complex for the Apollo automotive SoC.",
+      "interfaces": [],
+      "properties": [
+        {
+          "name": "CPU",
+          "type": "constant",
+          "default": "Arm Cortex-A720AE x16"
+        },
+        {
+          "name": "Topology",
+          "type": "constant",
+          "default": "4 clusters x 4 cores"
+        }
+      ]
+    },
+    {
+      "name": "Apollo RSE Block",
+      "category": "Apollo SoC/Safety",
+      "description": "Root of Secure Enclave processing block.",
+      "interfaces": [],
+      "properties": [
+        {
+          "name": "Lockstep",
+          "type": "constant",
+          "default": "Arm Cortex-M55 x2 (DCLS)"
+        }
+      ]
+    },
+    {
+      "name": "Apollo Safety Island Block",
+      "category": "Apollo SoC/Safety",
+      "description": "Dual-cluster real-time safety island.",
+      "interfaces": [],
+      "properties": [
+        {
+          "name": "Cluster 0",
+          "type": "constant",
+          "default": "Cortex-R82AE x2 (DCLS)"
+        },
+        {
+          "name": "Cluster 1",
+          "type": "constant",
+          "default": "Cortex-R82AE x4"
+        }
+      ]
+    },
+    {
+      "name": "Apollo IO Peripheral Block",
+      "category": "Apollo SoC/IO",
+      "description": "Low-speed control and peripheral interfaces.",
+      "interfaces": [
+        {
+          "name": "I2C ISP0",
+          "type": "i2c",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO ISP0",
+          "type": "gpio",
+          "direction": "output",
+          "side": "left",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "I2C ISP1",
+          "type": "i2c",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 2,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO ISP1",
+          "type": "gpio",
+          "direction": "output",
+          "side": "left",
+          "sidePosition": 3,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "I2C ISP2",
+          "type": "i2c",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 4,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO ISP2",
+          "type": "gpio",
+          "direction": "output",
+          "side": "left",
+          "sidePosition": 5,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "SPI Aurix",
+          "type": "spi",
+          "direction": "output",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO Aurix",
+          "type": "gpio",
+          "direction": "output",
+          "side": "right",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "I2C",
+          "type": "constant",
+          "default": "4 controllers"
+        },
+        {
+          "name": "SPI",
+          "type": "constant",
+          "default": "4 controllers"
+        },
+        {
+          "name": "UART",
+          "type": "constant",
+          "default": "6 ports"
+        },
+        {
+          "name": "GPIO",
+          "type": "constant",
+          "default": "20 lines"
+        }
+      ]
+    },
+    {
+      "name": "Apollo Camera Block",
+      "category": "Apollo SoC/Camera",
+      "description": "Camera ingress block for external image-signal processors.",
+      "interfaces": [
+        {
+          "name": "MIPI-CSI2[0]",
+          "type": "mipi-csi2",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "MIPI-CSI2[1]",
+          "type": "mipi-csi2",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "MIPI-CSI2[2]",
+          "type": "mipi-csi2",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 2,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "MIPI-CSI2[3]",
+          "type": "mipi-csi2",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 3,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Ingress",
+          "type": "constant",
+          "default": "MIPI-CSI2 x4"
+        }
+      ]
+    },
+    {
+      "name": "Apollo High-Speed Block",
+      "category": "Apollo SoC/High Speed",
+      "description": "High-bandwidth networking and expansion interfaces.",
+      "interfaces": [
+        {
+          "name": "Ethernet 10G[0]",
+          "type": "ethernet-10g",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "Ethernet 10G[1]",
+          "type": "ethernet-10g",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "PCIe Gen5[0]",
+          "type": "pcie-gen5",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Ethernet",
+          "type": "constant",
+          "default": "10G x2 + 1G x1"
+        },
+        {
+          "name": "PCIe",
+          "type": "constant",
+          "default": "Gen5 x2"
+        },
+        {
+          "name": "USB",
+          "type": "constant",
+          "default": "USB 2.0 x1"
+        }
+      ]
+    },
+    {
+      "name": "Apollo Memory Block",
+      "category": "Apollo SoC/Memory",
+      "description": "External DRAM controller and physical interface.",
+      "interfaces": [
+        {
+          "name": "DRAM",
+          "type": "dram",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Memory interface",
+          "type": "constant",
+          "default": "DRAM Controller + PHY"
+        }
+      ]
+    },
+    {
+      "name": "Apollo Storage Block",
+      "category": "Apollo SoC/Storage",
+      "description": "High-speed and boot-storage controllers.",
+      "interfaces": [
+        {
+          "name": "QSPI",
+          "type": "qspi",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "UFS",
+          "type": "constant",
+          "default": "4.0 Controller + PHY"
+        },
+        {
+          "name": "Boot storage",
+          "type": "constant",
+          "default": "QSPI port"
+        }
+      ]
+    },
+    {
+      "name": "Saturn External ISP",
+      "category": "Saturn Board/Camera",
+      "description": "External image-signal processor connected to Apollo camera and control interfaces.",
+      "interfaces": [
+        {
+          "name": "MIPI-CSI2",
+          "type": "mipi-csi2",
+          "direction": "output",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "I2C control",
+          "type": "i2c",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO control",
+          "type": "gpio",
+          "direction": "input",
+          "side": "right",
+          "sidePosition": 2,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Role",
+          "type": "constant",
+          "default": "External camera ISP"
+        }
+      ]
+    },
+    {
+      "name": "Saturn LPDDR5x",
+      "category": "Saturn Board/Memory",
+      "interfaces": [
+        {
+          "name": "DRAM",
+          "type": "dram",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Capacity",
+          "type": "constant",
+          "default": "32 GB"
+        },
+        {
+          "name": "Technology",
+          "type": "constant",
+          "default": "LPDDR5x"
+        }
+      ]
+    },
+    {
+      "name": "Saturn QSPI Flash",
+      "category": "Saturn Board/Storage",
+      "interfaces": [
+        {
+          "name": "QSPI",
+          "type": "qspi",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Capacity",
+          "type": "constant",
+          "default": "64 MB"
+        }
+      ]
+    },
+    {
+      "name": "Saturn NVMe SSD",
+      "category": "Saturn Board/Storage",
+      "interfaces": [
+        {
+          "name": "PCIe Gen5",
+          "type": "pcie-gen5",
+          "direction": "inout",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Capacity",
+          "type": "constant",
+          "default": "256 GB"
+        },
+        {
+          "name": "Protocol",
+          "type": "constant",
+          "default": "NVMe"
+        }
+      ]
+    },
+    {
+      "name": "Saturn Ethernet Switch",
+      "category": "Saturn Board/Networking",
+      "interfaces": [
+        {
+          "name": "10G uplink[0]",
+          "type": "ethernet-10g",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "10G uplink[1]",
+          "type": "ethernet-10g",
+          "direction": "inout",
+          "side": "right",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "Fabric",
+          "type": "constant",
+          "default": "Automotive Ethernet"
+        }
+      ]
+    },
+    {
+      "name": "Saturn Aurix TC397",
+      "category": "Saturn Board/Safety",
+      "interfaces": [
+        {
+          "name": "SPI",
+          "type": "spi",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 0,
+          "maxConnectionsCount": 1
+        },
+        {
+          "name": "GPIO",
+          "type": "gpio",
+          "direction": "input",
+          "side": "left",
+          "sidePosition": 1,
+          "maxConnectionsCount": 1
+        }
+      ],
+      "properties": [
+        {
+          "name": "MCU",
+          "type": "constant",
+          "default": "Infineon AURIX TC397"
+        }
+      ]
+    }
+  ]
+}

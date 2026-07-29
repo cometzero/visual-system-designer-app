@@ -11,6 +11,14 @@ The tool can also be used to generate and build [Zephyr RTOS](https://zephyrproj
 
 https://github.com/antmicro/visual-system-designer-app/assets/114056459/9262c9db-82ad-4abf-ac39-a331427065c2
 
+### Apollo SoC and Saturn Board
+
+The browser-only Apollo ADAS SoC and Saturn baseboard example can be built
+without Zephyr or Renode. Its source graph, component specification, exact
+`./workspace` and `./build` workflow, clean-clone instructions, and LAN access
+guide are in
+[demo/apollo-saturn/README.md](./demo/apollo-saturn/README.md).
+
 ## Prerequisites
 
 The VSD application currently depends on other projects: kenning-pipeline-manager, Zephyr and Renode, therefore their dependencies must be installed first.
