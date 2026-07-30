@@ -1,621 +1,880 @@
 {
   "version": "20230830.11",
-  "graph": {
-    "id": "graph-saturn-apollo-overview",
-    "name": "Saturn Board — Apollo SoC Block Overview",
-    "nodes": [
-      {
-        "id": "flat-switch",
-        "name": "Saturn Ethernet Switch",
-        "instanceName": "Ethernet Switch",
-        "position": {
-          "x": 1150,
-          "y": 50
-        },
-        "width": 300,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.switch.eth0",
-            "name": "10G uplink[0]",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.switch.eth1",
-            "name": "10G uplink[1]",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 1
-          }
-        ]
-      },
-      {
-        "id": "flat-aurix",
-        "name": "Saturn Aurix TC397",
-        "instanceName": "AURIX TC397 MCU",
-        "position": {
-          "x": 650,
-          "y": 50
-        },
-        "width": 300,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.aurix.spi",
-            "name": "SPI",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.aurix.gpio",
-            "name": "GPIO",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 1
-          }
-        ]
-      },
-      {
-        "id": "flat-isp0",
-        "name": "Saturn External ISP",
-        "instanceName": "External ISP 0",
-        "position": {
-          "x": 50,
-          "y": 360
-        },
-        "width": 280,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.isp0.mipi",
-            "name": "MIPI-CSI2",
-            "direction": "output",
-            "side": "right",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.isp0.i2c",
-            "name": "I2C control",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.isp0.gpio",
-            "name": "GPIO control",
-            "direction": "input",
-            "side": "right",
-            "sidePosition": 2
-          }
-        ]
-      },
-      {
-        "id": "flat-isp1",
-        "name": "Saturn External ISP",
-        "instanceName": "External ISP 1",
-        "position": {
-          "x": 50,
-          "y": 650
-        },
-        "width": 280,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.isp1.mipi",
-            "name": "MIPI-CSI2",
-            "direction": "output",
-            "side": "right",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.isp1.i2c",
-            "name": "I2C control",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.isp1.gpio",
-            "name": "GPIO control",
-            "direction": "input",
-            "side": "right",
-            "sidePosition": 2
-          }
-        ]
-      },
-      {
-        "id": "flat-isp2",
-        "name": "Saturn External ISP",
-        "instanceName": "External ISP 2",
-        "position": {
-          "x": 50,
-          "y": 940
-        },
-        "width": 280,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.isp2.mipi",
-            "name": "MIPI-CSI2",
-            "direction": "output",
-            "side": "right",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.isp2.i2c",
-            "name": "I2C control",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.isp2.gpio",
-            "name": "GPIO control",
-            "direction": "input",
-            "side": "right",
-            "sidePosition": 2
-          }
-        ]
-      },
-      {
-        "id": "flat-camera",
-        "name": "Apollo Camera Block",
-        "instanceName": "Apollo · Camera Block",
-        "position": {
-          "x": 500,
-          "y": 350
-        },
-        "width": 340,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.camera.mipi0",
-            "name": "MIPI-CSI2[0]",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.camera.mipi1",
-            "name": "MIPI-CSI2[1]",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.camera.mipi2",
-            "name": "MIPI-CSI2[2]",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 2
-          },
-          {
-            "id": "flat.camera.mipi3",
-            "name": "MIPI-CSI2[3]",
-            "direction": "input",
-            "side": "left",
-            "sidePosition": 3
-          }
-        ]
-      },
-      {
-        "id": "flat-io",
-        "name": "Apollo IO Peripheral Block",
-        "instanceName": "Apollo · IO Peripheral Block",
-        "position": {
-          "x": 500,
-          "y": 650
-        },
-        "width": 350,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.io.i2c0",
-            "name": "I2C ISP0",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.io.gpio0",
-            "name": "GPIO ISP0",
-            "direction": "output",
-            "side": "left",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.io.i2c1",
-            "name": "I2C ISP1",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 2
-          },
-          {
-            "id": "flat.io.gpio1",
-            "name": "GPIO ISP1",
-            "direction": "output",
-            "side": "left",
-            "sidePosition": 3
-          },
-          {
-            "id": "flat.io.i2c2",
-            "name": "I2C ISP2",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 4
-          },
-          {
-            "id": "flat.io.gpio2",
-            "name": "GPIO ISP2",
-            "direction": "output",
-            "side": "left",
-            "sidePosition": 5
-          },
-          {
-            "id": "flat.io.spi",
-            "name": "SPI Aurix",
-            "direction": "output",
-            "side": "right",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.io.gpio-aurix",
-            "name": "GPIO Aurix",
-            "direction": "output",
-            "side": "right",
-            "sidePosition": 1
-          }
-        ]
-      },
-      {
-        "id": "flat-compute",
-        "name": "Apollo Primary Compute Block",
-        "instanceName": "Apollo · Primary Compute Block",
-        "position": {
-          "x": 900,
-          "y": 350
-        },
-        "width": 350,
-        "twoColumn": true,
-        "interfaces": []
-      },
-      {
-        "id": "flat-rse",
-        "name": "Apollo RSE Block",
-        "instanceName": "Apollo · RSE Block",
-        "position": {
-          "x": 900,
-          "y": 620
-        },
-        "width": 350,
-        "twoColumn": true,
-        "interfaces": []
-      },
-      {
-        "id": "flat-safety",
-        "name": "Apollo Safety Island Block",
-        "instanceName": "Apollo · Safety Island Block",
-        "position": {
-          "x": 900,
-          "y": 850
-        },
-        "width": 370,
-        "twoColumn": true,
-        "interfaces": []
-      },
-      {
-        "id": "flat-high-speed",
-        "name": "Apollo High-Speed Block",
-        "instanceName": "Apollo · High-Speed Block",
-        "position": {
-          "x": 1300,
-          "y": 350
-        },
-        "width": 370,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.high.eth0",
-            "name": "Ethernet 10G[0]",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 0
-          },
-          {
-            "id": "flat.high.eth1",
-            "name": "Ethernet 10G[1]",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 1
-          },
-          {
-            "id": "flat.high.pcie",
-            "name": "PCIe Gen5[0]",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 0
-          }
-        ]
-      },
-      {
-        "id": "flat-memory",
-        "name": "Apollo Memory Block",
-        "instanceName": "Apollo · Memory Block",
-        "position": {
-          "x": 1300,
-          "y": 700
-        },
-        "width": 370,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.memory.dram",
-            "name": "DRAM",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 0
-          }
-        ]
-      },
-      {
-        "id": "flat-storage",
-        "name": "Apollo Storage Block",
-        "instanceName": "Apollo · Storage Block",
-        "position": {
-          "x": 1300,
-          "y": 950
-        },
-        "width": 370,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.storage.qspi",
-            "name": "QSPI",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 0
-          }
-        ]
-      },
-      {
-        "id": "flat-nvme",
-        "name": "Saturn NVMe SSD",
-        "instanceName": "NVMe SSD 256GB",
-        "position": {
-          "x": 1750,
-          "y": 400
-        },
-        "width": 280,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.nvme.pcie",
-            "name": "PCIe Gen5",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 0
-          }
-        ]
-      },
-      {
-        "id": "flat-lpddr",
-        "name": "Saturn LPDDR5x",
-        "instanceName": "LPDDR5x 32GB",
-        "position": {
-          "x": 900,
-          "y": 1200
-        },
-        "width": 300,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.lpddr.dram",
-            "name": "DRAM",
-            "direction": "inout",
-            "side": "right",
-            "sidePosition": 0
-          }
-        ]
-      },
-      {
-        "id": "flat-flash",
-        "name": "Saturn QSPI Flash",
-        "instanceName": "QSPI Flash 64MB",
-        "position": {
-          "x": 1400,
-          "y": 1200
-        },
-        "width": 280,
-        "twoColumn": true,
-        "interfaces": [
-          {
-            "id": "flat.flash.qspi",
-            "name": "QSPI",
-            "direction": "inout",
-            "side": "left",
-            "sidePosition": 0
-          }
-        ]
-      }
-    ],
-    "connections": [
-      {
-        "id": "flat.conn.eth0",
-        "from": "flat.high.eth0",
-        "to": "flat.switch.eth0"
-      },
-      {
-        "id": "flat.conn.eth1",
-        "from": "flat.high.eth1",
-        "to": "flat.switch.eth1"
-      },
-      {
-        "id": "flat.conn.spi",
-        "from": "flat.io.spi",
-        "to": "flat.aurix.spi"
-      },
-      {
-        "id": "flat.conn.gpio-aurix",
-        "from": "flat.io.gpio-aurix",
-        "to": "flat.aurix.gpio"
-      },
-      {
-        "id": "flat.conn.isp0.mipi",
-        "from": "flat.isp0.mipi",
-        "to": "flat.camera.mipi0",
-        "anchors": [
-          {
-            "x": 465,
-            "y": 496
-          },
-          {
-            "x": 465,
-            "y": 491
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp0.i2c",
-        "from": "flat.io.i2c0",
-        "to": "flat.isp0.i2c",
-        "anchors": [
-          {
-            "x": 450,
-            "y": 953
-          },
-          {
-            "x": 450,
-            "y": 530
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp0.gpio",
-        "from": "flat.io.gpio0",
-        "to": "flat.isp0.gpio",
-        "anchors": [
-          {
-            "x": 435,
-            "y": 986
-          },
-          {
-            "x": 435,
-            "y": 563
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp1.mipi",
-        "from": "flat.isp1.mipi",
-        "to": "flat.camera.mipi1",
-        "anchors": [
-          {
-            "x": 420,
-            "y": 788
-          },
-          {
-            "x": 420,
-            "y": 524
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp1.i2c",
-        "from": "flat.io.i2c1",
-        "to": "flat.isp1.i2c",
-        "anchors": [
-          {
-            "x": 405,
-            "y": 1020
-          },
-          {
-            "x": 405,
-            "y": 824
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp1.gpio",
-        "from": "flat.io.gpio1",
-        "to": "flat.isp1.gpio",
-        "anchors": [
-          {
-            "x": 390,
-            "y": 1053
-          },
-          {
-            "x": 390,
-            "y": 856
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp2.mipi",
-        "from": "flat.isp2.mipi",
-        "to": "flat.camera.mipi2",
-        "anchors": [
-          {
-            "x": 375,
-            "y": 1079
-          },
-          {
-            "x": 375,
-            "y": 558
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp2.i2c",
-        "from": "flat.io.i2c2",
-        "to": "flat.isp2.i2c",
-        "anchors": [
-          {
-            "x": 360,
-            "y": 1087
-          },
-          {
-            "x": 360,
-            "y": 1110
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.isp2.gpio",
-        "from": "flat.io.gpio2",
-        "to": "flat.isp2.gpio",
-        "anchors": [
-          {
-            "x": 345,
-            "y": 1120
-          },
-          {
-            "x": 345,
-            "y": 1143
-          }
-        ]
-      },
-      {
-        "id": "flat.conn.pcie",
-        "from": "flat.high.pcie",
-        "to": "flat.nvme.pcie"
-      },
-      {
-        "id": "flat.conn.dram",
-        "from": "flat.memory.dram",
-        "to": "flat.lpddr.dram"
-      },
-      {
-        "id": "flat.conn.qspi",
-        "from": "flat.storage.qspi",
-        "to": "flat.flash.qspi"
-      }
-    ]
-  },
   "metadata": {
     "movementStep": 10,
     "randomizedOffset": false
-  }
+  },
+  "graph": {
+    "entryGraph": "graph-saturn-board"
+  },
+  "subgraphs": [
+    {
+      "id": "graph-apollo-soc",
+      "name": "Apollo SoC — Internal Blocks",
+      "nodes": [
+        {
+          "id": "flat-camera",
+          "name": "Apollo Camera Block",
+          "instanceName": "Camera Block",
+          "position": {
+            "x": 50,
+            "y": 180
+          },
+          "width": 340,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.camera.mipi0",
+              "name": "MIPI-CSI2[0]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.camera.mipi1",
+              "name": "MIPI-CSI2[1]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.camera.mipi2",
+              "name": "MIPI-CSI2[2]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 2
+            },
+            {
+              "id": "flat.camera.mipi3",
+              "name": "MIPI-CSI2[3]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 3
+            }
+          ]
+        },
+        {
+          "id": "flat-io",
+          "name": "Apollo IO Peripheral Block",
+          "instanceName": "IO Peripheral Block",
+          "position": {
+            "x": 50,
+            "y": 850
+          },
+          "width": 350,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.io.i2c0",
+              "name": "I2C ISP0",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.io.gpio0",
+              "name": "GPIO ISP0",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.io.i2c1",
+              "name": "I2C ISP1",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 2
+            },
+            {
+              "id": "flat.io.gpio1",
+              "name": "GPIO ISP1",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.io.i2c2",
+              "name": "I2C ISP2",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 4
+            },
+            {
+              "id": "flat.io.gpio2",
+              "name": "GPIO ISP2",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 2
+            },
+            {
+              "id": "flat.io.spi",
+              "name": "SPI Aurix",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 3
+            },
+            {
+              "id": "flat.io.gpio-aurix",
+              "name": "GPIO Aurix",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 4
+            }
+          ]
+        },
+        {
+          "id": "flat-compute",
+          "name": "Apollo Primary Compute Block",
+          "instanceName": "Primary Compute Block",
+          "position": {
+            "x": 600,
+            "y": 100
+          },
+          "width": 350,
+          "twoColumn": true,
+          "interfaces": []
+        },
+        {
+          "id": "flat-rse",
+          "name": "Apollo RSE Block",
+          "instanceName": "RSE Block",
+          "position": {
+            "x": 600,
+            "y": 450
+          },
+          "width": 350,
+          "twoColumn": true,
+          "interfaces": []
+        },
+        {
+          "id": "flat-safety",
+          "name": "Apollo Safety Island Block",
+          "instanceName": "Safety Island Block",
+          "position": {
+            "x": 600,
+            "y": 750
+          },
+          "width": 370,
+          "twoColumn": true,
+          "interfaces": []
+        },
+        {
+          "id": "flat-high-speed",
+          "name": "Apollo High-Speed Block",
+          "instanceName": "High-Speed Block",
+          "position": {
+            "x": 1150,
+            "y": 100
+          },
+          "width": 370,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.high.eth0",
+              "name": "Ethernet 10G[0]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.high.eth1",
+              "name": "Ethernet 10G[1]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.high.pcie",
+              "name": "PCIe Gen5[0]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 2
+            }
+          ]
+        },
+        {
+          "id": "flat-memory",
+          "name": "Apollo Memory Block",
+          "instanceName": "Memory Block",
+          "position": {
+            "x": 1150,
+            "y": 650
+          },
+          "width": 370,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.memory.dram",
+              "name": "DRAM",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 0
+            }
+          ]
+        },
+        {
+          "id": "flat-storage",
+          "name": "Apollo Storage Block",
+          "instanceName": "Storage Block",
+          "position": {
+            "x": 1150,
+            "y": 1000
+          },
+          "width": 370,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.storage.qspi",
+              "name": "QSPI",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 0
+            }
+          ]
+        }
+      ],
+      "connections": [
+        {
+          "id": "apollo.internal.eth0",
+          "from": "flat.high.eth0",
+          "to": "apollo.boundary.eth0"
+        },
+        {
+          "id": "apollo.internal.eth1",
+          "from": "flat.high.eth1",
+          "to": "apollo.boundary.eth1"
+        },
+        {
+          "id": "apollo.internal.spi",
+          "from": "flat.io.spi",
+          "to": "apollo.boundary.spi"
+        },
+        {
+          "id": "apollo.internal.gpio-aurix",
+          "from": "flat.io.gpio-aurix",
+          "to": "apollo.boundary.gpio-aurix"
+        },
+        {
+          "id": "apollo.internal.mipi0",
+          "from": "apollo.boundary.mipi0",
+          "to": "flat.camera.mipi0"
+        },
+        {
+          "id": "apollo.internal.i2c0",
+          "from": "flat.io.i2c0",
+          "to": "apollo.boundary.i2c0"
+        },
+        {
+          "id": "apollo.internal.gpio0",
+          "from": "flat.io.gpio0",
+          "to": "apollo.boundary.gpio0"
+        },
+        {
+          "id": "apollo.internal.mipi1",
+          "from": "apollo.boundary.mipi1",
+          "to": "flat.camera.mipi1"
+        },
+        {
+          "id": "apollo.internal.i2c1",
+          "from": "flat.io.i2c1",
+          "to": "apollo.boundary.i2c1"
+        },
+        {
+          "id": "apollo.internal.gpio1",
+          "from": "flat.io.gpio1",
+          "to": "apollo.boundary.gpio1"
+        },
+        {
+          "id": "apollo.internal.mipi2",
+          "from": "apollo.boundary.mipi2",
+          "to": "flat.camera.mipi2"
+        },
+        {
+          "id": "apollo.internal.i2c2",
+          "from": "flat.io.i2c2",
+          "to": "apollo.boundary.i2c2"
+        },
+        {
+          "id": "apollo.internal.gpio2",
+          "from": "flat.io.gpio2",
+          "to": "apollo.boundary.gpio2"
+        },
+        {
+          "id": "apollo.internal.pcie",
+          "from": "flat.high.pcie",
+          "to": "apollo.boundary.pcie"
+        },
+        {
+          "id": "apollo.internal.dram",
+          "from": "flat.memory.dram",
+          "to": "apollo.boundary.dram"
+        },
+        {
+          "id": "apollo.internal.qspi",
+          "from": "flat.storage.qspi",
+          "to": "apollo.boundary.qspi"
+        }
+      ],
+      "interfaces": [
+        {
+          "id": "apollo.boundary.mipi0",
+          "nodePosition": {
+            "x": -400,
+            "y": 0
+          }
+        },
+        {
+          "id": "apollo.boundary.i2c0",
+          "nodePosition": {
+            "x": -400,
+            "y": 850
+          }
+        },
+        {
+          "id": "apollo.boundary.gpio0",
+          "nodePosition": {
+            "x": 50,
+            "y": 1650
+          }
+        },
+        {
+          "id": "apollo.boundary.mipi1",
+          "nodePosition": {
+            "x": -400,
+            "y": 260
+          }
+        },
+        {
+          "id": "apollo.boundary.i2c1",
+          "nodePosition": {
+            "x": -400,
+            "y": 1110
+          }
+        },
+        {
+          "id": "apollo.boundary.gpio1",
+          "nodePosition": {
+            "x": 400,
+            "y": 1650
+          }
+        },
+        {
+          "id": "apollo.boundary.mipi2",
+          "nodePosition": {
+            "x": -400,
+            "y": 520
+          }
+        },
+        {
+          "id": "apollo.boundary.i2c2",
+          "nodePosition": {
+            "x": -400,
+            "y": 1370
+          }
+        },
+        {
+          "id": "apollo.boundary.gpio2",
+          "nodePosition": {
+            "x": 750,
+            "y": 1650
+          }
+        },
+        {
+          "id": "apollo.boundary.eth0",
+          "nodePosition": {
+            "x": 1700,
+            "y": 0
+          }
+        },
+        {
+          "id": "apollo.boundary.eth1",
+          "nodePosition": {
+            "x": 1700,
+            "y": 260
+          }
+        },
+        {
+          "id": "apollo.boundary.dram",
+          "nodePosition": {
+            "x": 1700,
+            "y": 780
+          }
+        },
+        {
+          "id": "apollo.boundary.spi",
+          "nodePosition": {
+            "x": 1100,
+            "y": 1650
+          }
+        },
+        {
+          "id": "apollo.boundary.gpio-aurix",
+          "nodePosition": {
+            "x": 1450,
+            "y": 1650
+          }
+        },
+        {
+          "id": "apollo.boundary.pcie",
+          "nodePosition": {
+            "x": 1700,
+            "y": 520
+          }
+        },
+        {
+          "id": "apollo.boundary.qspi",
+          "nodePosition": {
+            "x": 1700,
+            "y": 1040
+          }
+        }
+      ]
+    },
+    {
+      "id": "graph-saturn-board",
+      "name": "Saturn Board — Apollo SoC Overview",
+      "nodes": [
+        {
+          "id": "flat-switch",
+          "name": "Saturn Ethernet Switch",
+          "instanceName": "Ethernet Switch",
+          "position": {
+            "x": 250,
+            "y": 50
+          },
+          "width": 300,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.switch.eth0",
+              "name": "10G uplink[0]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.switch.eth1",
+              "name": "10G uplink[1]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 1
+            }
+          ]
+        },
+        {
+          "id": "flat-aurix",
+          "name": "Saturn Aurix TC397",
+          "instanceName": "AURIX TC397 MCU",
+          "position": {
+            "x": 1200,
+            "y": 50
+          },
+          "width": 300,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.aurix.spi",
+              "name": "SPI",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.aurix.gpio",
+              "name": "GPIO",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 1
+            }
+          ]
+        },
+        {
+          "id": "flat-isp0",
+          "name": "Saturn External ISP",
+          "instanceName": "External ISP 0",
+          "position": {
+            "x": 50,
+            "y": 350
+          },
+          "width": 280,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.isp0.mipi",
+              "name": "MIPI-CSI2",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.isp0.i2c",
+              "name": "I2C control",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.isp0.gpio",
+              "name": "GPIO control",
+              "direction": "input",
+              "side": "right",
+              "sidePosition": 2
+            }
+          ]
+        },
+        {
+          "id": "flat-isp1",
+          "name": "Saturn External ISP",
+          "instanceName": "External ISP 1",
+          "position": {
+            "x": 50,
+            "y": 625
+          },
+          "width": 280,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.isp1.mipi",
+              "name": "MIPI-CSI2",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.isp1.i2c",
+              "name": "I2C control",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.isp1.gpio",
+              "name": "GPIO control",
+              "direction": "input",
+              "side": "right",
+              "sidePosition": 2
+            }
+          ]
+        },
+        {
+          "id": "flat-isp2",
+          "name": "Saturn External ISP",
+          "instanceName": "External ISP 2",
+          "position": {
+            "x": 50,
+            "y": 900
+          },
+          "width": 280,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.isp2.mipi",
+              "name": "MIPI-CSI2",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 0
+            },
+            {
+              "id": "flat.isp2.i2c",
+              "name": "I2C control",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 1
+            },
+            {
+              "id": "flat.isp2.gpio",
+              "name": "GPIO control",
+              "direction": "input",
+              "side": "right",
+              "sidePosition": 2
+            }
+          ]
+        },
+        {
+          "id": "flat-nvme",
+          "name": "Saturn NVMe SSD",
+          "instanceName": "NVMe SSD 256GB",
+          "position": {
+            "x": 1250,
+            "y": 550
+          },
+          "width": 280,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.nvme.pcie",
+              "name": "PCIe Gen5",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 0
+            }
+          ]
+        },
+        {
+          "id": "flat-lpddr",
+          "name": "Saturn LPDDR5x",
+          "instanceName": "LPDDR5x 32GB",
+          "position": {
+            "x": 300,
+            "y": 1150
+          },
+          "width": 300,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.lpddr.dram",
+              "name": "DRAM",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 0
+            }
+          ]
+        },
+        {
+          "id": "flat-flash",
+          "name": "Saturn QSPI Flash",
+          "instanceName": "QSPI Flash 64MB",
+          "position": {
+            "x": 1200,
+            "y": 1150
+          },
+          "width": 280,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "flat.flash.qspi",
+              "name": "QSPI",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 0
+            }
+          ]
+        },
+        {
+          "id": "saturn-apollo-soc",
+          "name": "Apollo SoC",
+          "instanceName": "Apollo SoC",
+          "position": {
+            "x": 650,
+            "y": 350
+          },
+          "width": 500,
+          "twoColumn": true,
+          "interfaces": [
+            {
+              "id": "apollo.port.mipi0",
+              "name": "Camera MIPI-CSI2[0]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 0,
+              "subgraphNodeId": "apollo.boundary.mipi0"
+            },
+            {
+              "id": "apollo.port.i2c0",
+              "name": "IO I2C ISP0",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 1,
+              "subgraphNodeId": "apollo.boundary.i2c0"
+            },
+            {
+              "id": "apollo.port.gpio0",
+              "name": "IO GPIO ISP0",
+              "direction": "output",
+              "side": "left",
+              "sidePosition": 2,
+              "subgraphNodeId": "apollo.boundary.gpio0"
+            },
+            {
+              "id": "apollo.port.mipi1",
+              "name": "Camera MIPI-CSI2[1]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 3,
+              "subgraphNodeId": "apollo.boundary.mipi1"
+            },
+            {
+              "id": "apollo.port.i2c1",
+              "name": "IO I2C ISP1",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 4,
+              "subgraphNodeId": "apollo.boundary.i2c1"
+            },
+            {
+              "id": "apollo.port.gpio1",
+              "name": "IO GPIO ISP1",
+              "direction": "output",
+              "side": "left",
+              "sidePosition": 5,
+              "subgraphNodeId": "apollo.boundary.gpio1"
+            },
+            {
+              "id": "apollo.port.mipi2",
+              "name": "Camera MIPI-CSI2[2]",
+              "direction": "input",
+              "side": "left",
+              "sidePosition": 6,
+              "subgraphNodeId": "apollo.boundary.mipi2"
+            },
+            {
+              "id": "apollo.port.i2c2",
+              "name": "IO I2C ISP2",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 7,
+              "subgraphNodeId": "apollo.boundary.i2c2"
+            },
+            {
+              "id": "apollo.port.gpio2",
+              "name": "IO GPIO ISP2",
+              "direction": "output",
+              "side": "left",
+              "sidePosition": 8,
+              "subgraphNodeId": "apollo.boundary.gpio2"
+            },
+            {
+              "id": "apollo.port.eth0",
+              "name": "High-Speed Ethernet 10G[0]",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 9,
+              "subgraphNodeId": "apollo.boundary.eth0"
+            },
+            {
+              "id": "apollo.port.eth1",
+              "name": "High-Speed Ethernet 10G[1]",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 10,
+              "subgraphNodeId": "apollo.boundary.eth1"
+            },
+            {
+              "id": "apollo.port.dram",
+              "name": "Memory DRAM",
+              "direction": "inout",
+              "side": "left",
+              "sidePosition": 11,
+              "subgraphNodeId": "apollo.boundary.dram"
+            },
+            {
+              "id": "apollo.port.spi",
+              "name": "IO SPI Aurix",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 0,
+              "subgraphNodeId": "apollo.boundary.spi"
+            },
+            {
+              "id": "apollo.port.gpio-aurix",
+              "name": "IO GPIO Aurix",
+              "direction": "output",
+              "side": "right",
+              "sidePosition": 1,
+              "subgraphNodeId": "apollo.boundary.gpio-aurix"
+            },
+            {
+              "id": "apollo.port.pcie",
+              "name": "High-Speed PCIe Gen5[0]",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 2,
+              "subgraphNodeId": "apollo.boundary.pcie"
+            },
+            {
+              "id": "apollo.port.qspi",
+              "name": "Storage QSPI",
+              "direction": "inout",
+              "side": "right",
+              "sidePosition": 3,
+              "subgraphNodeId": "apollo.boundary.qspi"
+            }
+          ],
+          "subgraph": "graph-apollo-soc"
+        }
+      ],
+      "connections": [
+        {
+          "id": "flat.conn.eth0",
+          "from": "apollo.port.eth0",
+          "to": "flat.switch.eth0"
+        },
+        {
+          "id": "flat.conn.eth1",
+          "from": "apollo.port.eth1",
+          "to": "flat.switch.eth1"
+        },
+        {
+          "id": "flat.conn.spi",
+          "from": "apollo.port.spi",
+          "to": "flat.aurix.spi"
+        },
+        {
+          "id": "flat.conn.gpio-aurix",
+          "from": "apollo.port.gpio-aurix",
+          "to": "flat.aurix.gpio"
+        },
+        {
+          "id": "flat.conn.isp0.mipi",
+          "from": "flat.isp0.mipi",
+          "to": "apollo.port.mipi0"
+        },
+        {
+          "id": "flat.conn.isp0.i2c",
+          "from": "apollo.port.i2c0",
+          "to": "flat.isp0.i2c"
+        },
+        {
+          "id": "flat.conn.isp0.gpio",
+          "from": "apollo.port.gpio0",
+          "to": "flat.isp0.gpio"
+        },
+        {
+          "id": "flat.conn.isp1.mipi",
+          "from": "flat.isp1.mipi",
+          "to": "apollo.port.mipi1"
+        },
+        {
+          "id": "flat.conn.isp1.i2c",
+          "from": "apollo.port.i2c1",
+          "to": "flat.isp1.i2c"
+        },
+        {
+          "id": "flat.conn.isp1.gpio",
+          "from": "apollo.port.gpio1",
+          "to": "flat.isp1.gpio"
+        },
+        {
+          "id": "flat.conn.isp2.mipi",
+          "from": "flat.isp2.mipi",
+          "to": "apollo.port.mipi2"
+        },
+        {
+          "id": "flat.conn.isp2.i2c",
+          "from": "apollo.port.i2c2",
+          "to": "flat.isp2.i2c"
+        },
+        {
+          "id": "flat.conn.isp2.gpio",
+          "from": "apollo.port.gpio2",
+          "to": "flat.isp2.gpio"
+        },
+        {
+          "id": "flat.conn.pcie",
+          "from": "apollo.port.pcie",
+          "to": "flat.nvme.pcie"
+        },
+        {
+          "id": "flat.conn.dram",
+          "from": "apollo.port.dram",
+          "to": "flat.lpddr.dram"
+        },
+        {
+          "id": "flat.conn.qspi",
+          "from": "apollo.port.qspi",
+          "to": "flat.flash.qspi"
+        }
+      ]
+    }
+  ]
 }

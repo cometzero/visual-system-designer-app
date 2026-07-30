@@ -3,9 +3,14 @@
 This browser-only demo models the Apollo ADAS SoC blocks and the Saturn
 baseboard. It does not build or run Zephyr or Renode.
 
-- `components-specification.json` defines the Apollo blocks and Saturn
-  components, interfaces, directions, and displayed capabilities.
-- `saturn-board-overview.json` is the default single-canvas board view.
+- `components-specification.json` defines the Apollo SoC subgraph, its internal
+  blocks, Saturn components, interfaces, directions, and displayed capabilities.
+- `saturn-board-overview.json` shows one Apollo SoC node on the Saturn board and
+  stores the eight internal blocks in an editable nested graph.
+
+Right-click the `Apollo SoC` node and select **Edit Subgraph** to enter the SoC
+view. Use **Return from subgraph editor** in the top toolbar to return to the
+Saturn board.
 
 All downloaded tools stay in `./workspace`, and generated static files go to
 `./build`.
